@@ -1,0 +1,5 @@
+/myEnv
+/my_env
+*.pyc
+__pycache__/
+.vscode/
